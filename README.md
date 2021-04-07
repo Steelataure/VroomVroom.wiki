@@ -7,4 +7,5 @@ Télécharger dans releases le fichier .rar (ouvrir avec winrar) et lancer avec 
 Le but du jeu est donc d'arriver le plus rapidement à la case de fin. Les collisions avec les obstacles, murs pénalise le joueur avec ajout de temps à son score.
 
 Le record en temps est 4.1s donc bonne chance !!
-[](https://zupimages.net/viewer.php?id=21/14/4xr9.png)
+
+![](![jeu](https://zupimages.net/up/21/14/4xr9.png))
