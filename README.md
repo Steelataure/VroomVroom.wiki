@@ -14,7 +14,7 @@ Le record en temps est 4.1s donc bonne chance !!
 
 ![jeu](https://zupimages.net/up/21/14/4xr9.png)
 
-##Auteurs
+## Auteurs
 
 Alexandre Buisset alias Steel
 Wandrille Legras
